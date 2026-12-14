@@ -427,4 +427,4 @@ if __name__ == '__main__':
     server_console.print("[bold green]Servidor Pelusas listo en http://localhost:5000[/bold green]")
     # use_reloader=False es importante si usas variables globales como _human_decision_events
     # y no quieres que se reinicien con cada guardado de archivo en modo debug.
-    socketio.run(app, debug=True, host='0.0.0.0', port=5000, use_reloader=False)
+    socketio.run(app, debug=False, host='127.0.0.1', port=5000, use_reloader=False)

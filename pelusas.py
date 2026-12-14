@@ -1,3 +1,4 @@
+import os
 
 import requests
 import json
@@ -18,27 +19,27 @@ MODELS = [
         "name": "Google Gemini 2.0 Flash",
         "id": "gemini-2.0-flash",
         "api_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent",
-        "api_key": "YOUR_GEMINI_API_KEY", # Reemplazar con tu clave real o variable de entorno
+        "api_key": os.environ.get("GEMINI_API_KEY", ""),
         "provider": "google"
     },
     {
         "name": "DeepSeek Chat",
         "id": "deepseek-chat",
         "api_url": "https://api.deepseek.com/chat/completions",
-        "api_key": "YOUR_DEEPSEEK_API_KEY", # Reemplazar
+        "api_key": os.environ.get("DEEPSEEK_API_KEY", ""),
         "provider": "deepseek"
     },
     {
         "name": "Google Gemini 2.5 Flash",
         "id": "gemini-2.5-flash",
         "api_url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
-        "api_key": "YOUR_GEMINI_API_KEY"
+        "api_key": os.environ.get("GEMINI_API_KEY", "")
     },
     {
         "name": "Meta Llama 4 Maverick",
         "id": "meta-llama/llama-4-maverick:free",
         "api_url": "https://openrouter.ai/api/v1/chat/completions",
-        "api_key": "YOUR_OPENROUTER_API_KEY",
+        "api_key": os.environ.get("OPENROUTER_API_KEY", ""),
         "provider": "openrouter"
     }
 

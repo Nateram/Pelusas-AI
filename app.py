@@ -1,3 +1,4 @@
+import os
 
 import requests as http_requests
 import json
@@ -13,7 +14,7 @@ socketio = SocketIO(app)
 server_console = RichConsole() 
 
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
-OPENROUTER_API_KEY = "YOUR_OPENROUTER_API_KEY" # ¡Reemplazar o usar variable de entorno!
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 
 _human_decision_events = {}
 _human_response_data = {}
